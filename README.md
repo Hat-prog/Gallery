@@ -1,4 +1,3 @@
 #Gallery
 
-- Responsive layout using flexible units and media query
-- Thumbnail layouts adapts between mobile and desktop.
+- A responsive image gallery that automatically adjusts for mobile and desktop screens. It features keyboard navigation and dynamic thumbnail bar.
