@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  background: #222;
+  color: white;
+  min-height: 100vh;
+}
+
+.gallery {
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  padding-top: 24px;
+}
+
+.viewer {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+#mainImage {
+  max-width: 70vw;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.nav-btn {
+  position: absolute;
+  top: 50%; /* vertical center */
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  font-size: 2.5rem;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.nav-btn-left {
+  left: 10px;
+}
+.nav-btn-right {
+  right: 10px;
+}
+
+@media (min-width: 800px) {
+  .thumbnails {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    padding: 20px 16px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 900px;
+  }
+}
+
+.thumbnails img {
+  height: 50px;
+  opacity: 0.5;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: 0.2s;
+  border-radius: 8px;
+}
+
+.thumbnails img:hover {
+  opacity: 1;
+}
+
+.thumbnails img:active {
+  opacity: 1;
+}
